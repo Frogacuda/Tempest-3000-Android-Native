@@ -1,0 +1,56 @@
+# Game files and the closed-source reference emulator: never in git.
+*.jag
+*.j64
+*.rom
+*.abs
+BigPEmu Jaguar/
+# Nested clones (own git history; pinned commits recorded in CLAUDE.md).
+# third_party/virtualjaguar and NuanceResurrection are vendored (tools/vendor_cores.py); their old git
+# histories live in _coregit (not published).
+third_party/_coregit/
+third_party/virtualjaguar/src/core/version.h
+third_party/SDL/
+reference/
+build/
+dist/
+logs/
+userdata/
+# TxK (PS Vita) game dump and Sony firmware: never in git.
+PCSB00494/
+vita_firmware/
+*.pup
+*.PUP
+
+Nuance_067/
+build_nuance/
+build_nuance_dbg/
+build_nuance_*/
+build_aot/
+aot_catalog/
+aot_catalog_hires/
+third_party/vita3k-libretro/
+third_party/strawberry/
+build_vita3k/
+third_party/mame-libretro/
+build_mame/
+*.zip
+# art: the source pictures stay out; what the package ships is tracked (panels, Steam art, the stings)
+art/*
+!art/panels/
+!art/steam/
+!art/sounds/
+art/panels/t81_2.png
+art/panels/t81_3.png
+art/sounds/*
+!art/sounds/*_move.wav
+!art/sounds/*_launch.wav
+third_party/realesrgan/
+
+# Python caches
+__pycache__/
+
+# Native T3K build outputs
+build-native/
+build-android/
+*.t3kpack
+third_party/audio-sources/

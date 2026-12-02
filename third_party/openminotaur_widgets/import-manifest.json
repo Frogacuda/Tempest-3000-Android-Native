@@ -1,0 +1,17 @@
+{
+  "source": "OpenMinotaur local engine checkout, modules/live_widgets",
+  "purpose": "CPU WidgetML runtime and vector font layout only; no GL renderer or original game assets",
+  "files": {
+    "value.h": "eb1605cae33836c2911b3bf5d59c9401581e0c8877282d95b0900d3cc16ca130",
+    "value.cpp": "61a0aec430064028e6967c88f09f3eb176ca842b120942cb99ffae5a2f6f4c28",
+    "widget_runtime.h": "9e18d5aa0347feb5a4aebabe3812c9cf65102a735de5137ea34bd8cb99cacf27",
+    "widget_runtime.cpp": "79d3713bb99bfd43534b4bd119b47132c0cb4458f30705a3762922cbd1a03156",
+    "widgetml_layout.h": "f392702591d5f824f03183a1350dec21bde2080725da07f75d7921fd8537225a",
+    "widgetml_layout.cpp": "5b310e80f9e979cdc62f0f34e16e33bd7ef374ddc22d8cc7073d2bb821f08cb6",
+    "vector/vector_types.h": "b9ea5b06d601a94272e833f7188952dbb1d0b5dbd68a646231741e3556e61cac",
+    "vector/vector_font.h": "8b6a3f22847a1a94aea6fea0f6a367a3af2128df3ad8080f86c862d7b1943c55",
+    "vector/vector_font.cpp": "1f08855284f71dcb8fd169dc581c5e773b667385240bb65f9d49b7e2227bd431",
+    "vector/font_hud.inc": "8b54de442359dadc7d84eb6f93ac96a84e69f1e04f27a2f4b3cb6b57afd2d73d",
+    "vector/font_menu.inc": "ab1dc90899edd7c7a227a62f9be891daad39d44a037aa5ff0d2e5ebaf128dfe2"
+  }
+}

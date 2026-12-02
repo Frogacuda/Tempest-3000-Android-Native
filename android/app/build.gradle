@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' }
+def nativeDir = providers.gradleProperty('tempestNativeDir').getOrElse('')
+def sdlDir = file(providers.gradleProperty('tempestSdlDir').getOrElse('../../third_party/SDL'))
+android {
+    namespace 'org.tempestcollection.t3k'
+    compileSdk 35
+    ndkVersion '27.2.12479018'
+    defaultConfig {
+        applicationId 'org.tempestcollection.t3k'
+        minSdk 28
+        targetSdk 35
+        versionCode 27
+        versionName '1.0'
+        ndk { abiFilters 'arm64-v8a' }
+        if (!nativeDir) externalNativeBuild { cmake {
+            arguments '-DTEMPEST_T3K_ONLY=ON', '-DBUILD_TESTING=OFF',
+                '-DTEMPEST_T3K_REFERENCE_TESTS=OFF', '-DTEMPEST_T3K_TIMING_RESEARCH=ON',
+                "-DTEMPEST_SDL_SOURCE_DIR=${sdlDir.absolutePath}", '-DCMAKE_BUILD_TYPE=Release'
+            targets 't3k', 'SDL3-shared'
+        } }
+    }
+    sourceSets.main.java.srcDirs += new File(sdlDir, 'android-project/app/src/main/java')
+    if (nativeDir) sourceSets.main.jniLibs.srcDirs = [file(nativeDir)]
+    else externalNativeBuild { cmake { path '../../CMakeLists.txt'; version '3.22.1' } }
+    buildTypes {
+        debug { debuggable true; jniDebuggable false }
+        release { minifyEnabled false }
+    }
+}
