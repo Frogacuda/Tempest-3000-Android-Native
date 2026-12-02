@@ -22,7 +22,7 @@ As a result, this has been successfully tested to run full speed on a MediaTek H
 - Android vector menus, automatic landscape/fullscreen handling and Vorbis music import.
 - Local disc-image import or a blank, user-supplied HTTPS download URL with progress and automatic cleanup.
 
-The gameâ€™s program, data and music are supplied by the userâ€™s disc image; they are not distributed with this project. This is an unofficial community project, not an official Llamasoft release.
+The game's program, data and music are supplied by the user's disc image; they are not distributed with this project. This is an unofficial community project, not an official Llamasoft or Atari release.
 
 ## Build and source package
 
@@ -32,10 +32,9 @@ Version 1.0 promotes the tested Preview 26 foundation without changing gameplay.
 
 ## Acknowledgements
 
-- **Jeff Minter / Llamasoft** â€” the original Tempest 3000 game.
-- **jedeyesniv-art** â€” [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection), the upstream project and the renderer/collection foundation used by this fork.
-- **Our contributions to Tempest Collection** â€” native game reconstruction, high-framerate simulation and effect adaptation, renderer fidelity and performance work, controls and integration improvements that form much of this forkâ€™s foundation.
-- **Nuance / NuanceResurrection contributors** â€” reference emulation and platform research used in reconstruction and validation.
-- **SDL, Xiph.org and OpenMinotaur contributors** â€” platform, audio and vector-interface dependencies.
+- **Jeff Minter / Llamasoft**” the original Tempest 3000 game.
+- **jedeyesniv-art** [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection), the upstream project and the renderer/collection foundation used by this fork.
+- **Nuance / NuanceResurrection contributors** reference emulation and platform research used in reverse engineering, reconstruction, and validation.
+- **SDL, Xiph.org platform and audio dependencies.
 
 See [credits and provenance](CREDITS.md), dependency notices under `third_party`, and the [preserved upstream README](docs/TEMPEST-COLLECTION-UPSTREAM-README.md). Existing notices and licenses are retained; this fork does not assign a new blanket license to upstream code or the original game.
