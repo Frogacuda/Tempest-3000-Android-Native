@@ -103,7 +103,7 @@ runs. Neither diagnostic is enabled by the normal launchers.
 Renderer clock tests cover both history policies at 16/36/48 references,
 irregular extra redraws, a full fill, brightening/darkening switches and a
 partial-interval handoff. Existing reference replay and memory checks remain
-separate from the high-rate visual comparison. John's frozen baseline handoff
+separate from the high-rate visual comparison. jedeyesniv-art's frozen baseline handoff
 is unchanged.
 
 Final checks: nine scripted routes passed (100,833 traced pictures, all at a

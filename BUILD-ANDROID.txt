@@ -45,7 +45,7 @@ Dependency license notices remain in their source directories. This snapshot doe
 
 ## Upstream acknowledgement
 
-This is a fork of John’s Tempest Collection (https://github.com/jedeyesniv-art/Tempest-Collection), substantially based on our contributions to its native implementation and improvements. See README.md and CREDITS.md for the shared project lineage.
+This is a fork of jedeyesniv-art’s Tempest Collection (https://github.com/jedeyesniv-art/Tempest-Collection), substantially based on our contributions to its native implementation and improvements. See README.md and CREDITS.md for the shared project lineage.
 
 ## Version 1.0 packaged APK
 

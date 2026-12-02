@@ -10,7 +10,7 @@ have been changed by this investigation.
 Three fresh complete original-code traces were captured: 8,000 emulated video
 fields each at 100,000 and 200,000 dispatch rounds per field, plus a 6,500-field
 100,000-round route releasing fire to reach deaths. The actual original game
-and software drawing kernels execute; the native reconstruction/John's renderer
+and software drawing kernels execute; the native reconstruction/jedeyesniv-art's renderer
 are not the measured execution path. Research replacement/parking options are
 zero. MPE3 packet workaround is Enabled, as required by this emulator setup.
 Read-only trace hooks now record scene initialization index, original gameplay
@@ -53,21 +53,21 @@ before the game. The available 720p stream is encoded at 60 fps. This identifies
 credible reference candidate; the capture chain and any temporal processing
 have not been independently verified.
 
-Inspected windows include the opening at 14–32 s, menus/level selection and the
-first level progression at 120–200 s, and later death/retry sequences at 630–710 s.
-Quarter-second contact sheets were inspected for 150–165.75 s and 657–668.75 s.
+Inspected windows include the opening at 14â€“32 s, menus/level selection and the
+first level progression at 120â€“200 s, and later death/retry sequences at 630â€“710 s.
+Quarter-second contact sheets were inspected for 150â€“165.75 s and 657â€“668.75 s.
 These are actual footage timestamps, not native emulator timestamps.
 
 | Phase | Footage window | What can currently be concluded |
 | --- | --- | --- |
-| Opening logo | ~17.5–24.5s | Movement and fade can anchor duration, but controller waiting/first visible frame must be ruled out before dividing126 authored steps by this window. |
-| Particle crawl |25.5–31.8s | Strong visible changes recur roughly every 4 encoded frames. Detection gives roughly 13–15 changes/s depending on threshold; this is not yet a logic-tick measurement. |
-| Level select |~131–137.5s | Entry, dwell and exit are distinct; user-controlled dwell prevents using total window duration as a rate. |
-| Level-clear web expansion |~150.5–153.5s | Candidate alignment to45authored steps suggests roughly15–18reference ticks/s for this occurrence. |
-| Following vortex |~153.5–156.75s | Candidate 106-step phase suggests roughly30–35reference ticks/s. |
-| Bonus |~157–158.75s | Candidate 32+28-step YAY/4000 phases occupy roughly 1.5–1.75 s, suggesting 34–40 reference ticks/s. |
-| Level entry |~158.75–164.25s | Bright transition, label and growing web must be timed separately; no single entry rate accepted. |
-| Death/retry |~658.5–668.5s | About 4 seconds of web/death effect precede a faster bright retry/label/spawn sequence. Same displayed level supports the death classification; exact death reason/starting depth is unresolved. |
+| Opening logo | ~17.5â€“24.5s | Movement and fade can anchor duration, but controller waiting/first visible frame must be ruled out before dividing126 authored steps by this window. |
+| Particle crawl |25.5â€“31.8s | Strong visible changes recur roughly every 4 encoded frames. Detection gives roughly 13â€“15 changes/s depending on threshold; this is not yet a logic-tick measurement. |
+| Level select |~131â€“137.5s | Entry, dwell and exit are distinct; user-controlled dwell prevents using total window duration as a rate. |
+| Level-clear web expansion |~150.5â€“153.5s | Candidate alignment to45authored steps suggests roughly15â€“18reference ticks/s for this occurrence. |
+| Following vortex |~153.5â€“156.75s | Candidate 106-step phase suggests roughly30â€“35reference ticks/s. |
+| Bonus |~157â€“158.75s | Candidate 32+28-step YAY/4000 phases occupy roughly 1.5â€“1.75 s, suggesting 34â€“40 reference ticks/s. |
+| Level entry |~158.75â€“164.25s | Bright transition, label and growing web must be timed separately; no single entry rate accepted. |
+| Death/retry |~658.5â€“668.5s | About 4 seconds of web/death effect precede a faster bright retry/label/spawn sequence. Same displayed level supports the death classification; exact death reason/starting depth is unresolved. |
 
 The numerical bands are **provisional inferences from phase alignment in one
 recording**, not adopted settings or statistically validated hardware rates.
@@ -79,8 +79,8 @@ start/end, original iteration count and lack of user interruption are known.
 ## Implications for the next timing changes
 
 Keep 120 Hz as the desired fine simulation/presentation capability, independently
-of reference progression. Do not apply gameplay's 24 Hz reference—or the existing
-30 Hz menu/60 Hz warp settings—to every scene by assumption. Even within a level
+of reference progression. Do not apply gameplay's 24 Hz referenceâ€”or the existing
+30 Hz menu/60 Hz warp settingsâ€”to every scene by assumption. Even within a level
 clear, web expansion, vortex, shared transition, bonus and entry are different
 pacing domains. Death also needs a distinct retry/entry handoff.
 
@@ -107,4 +107,4 @@ contact-sheet procedures are in `research/tempest-profile`.
 
 The Nuance instrumentation change is in`src/ResearchDriver.inl` of the local
 `research/nuance-upstream` checkout. No installed collection files or the frozen
-John integration patch were changed.
+jedeyesniv-art integration patch were changed.

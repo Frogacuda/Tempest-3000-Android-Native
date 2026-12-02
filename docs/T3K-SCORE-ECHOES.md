@@ -83,7 +83,7 @@ Evidence is in `research/tempest-profile`: `score-echo-comparison.json`,
 traces, and `runs/unified-menu-21` for nonstandard menu cadence. Existing
 hardware reference captures and original-code Nuance evidence remain available
 in `runs/reference-scene-cadence`. CRT and interpolation are off in these runs.
-John's frozen integration patch is unchanged.
+jedeyesniv-art's frozen integration patch is unchanged.
 
 Final live check: 1,200 regular-gameplay updates in 9.986 seconds (120.16 Hz),
 with 600 displayed pictures. The custom 21 menu trace confirms 21-equivalent

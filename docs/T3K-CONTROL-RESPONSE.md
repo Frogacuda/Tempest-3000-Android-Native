@@ -17,13 +17,13 @@ The separate Input device option is removed. On settings load, an old
 `control_device=mouse` selection migrates to `controller=mouse`; the retired key
 is reset so it cannot override later selections. New files omit that key.
 
-**Stick response curve** (`t3k_stick_curve`, 1.0–5.0, default 2.5) is shown for
+**Stick response curve** (`t3k_stick_curve`, 1.0â€“5.0, default 2.5) is shown for
 gamepads. Higher values give more stick travel to lower and middle movement
 speeds. The power curve acts between the native decoder's deadzone and maximum
 speed knees, rather than expanding the deadzone. Both stick axes are shaped;
 buttons, D-pad and keyboard directions are unchanged.
 
-**Sensitivity** (`t3k_input_gain`, 0.25–5.0, default 2.5) applies to the selected
+**Sensitivity** (`t3k_input_gain`, 0.25â€“5.0, default 2.5) applies to the selected
 input path. For analog input it scales active response after the curve; for
 mouse input it scales relative X displacement before the spinner accumulates
 fractions and applies its native wrap/safety limit. The curve does not affect
@@ -42,4 +42,4 @@ Level 9, analog level 15 and mouse scene-trial routes pass. An isolated old
 mouse-settings file migrates correctly and completes a mouse route with saved
 nondefault gain/curve values retained.
 
-This is research-branch work; the previously frozen John handoff is unchanged.
+This is research-branch work; the previously frozen jedeyesniv-art handoff is unchanged.

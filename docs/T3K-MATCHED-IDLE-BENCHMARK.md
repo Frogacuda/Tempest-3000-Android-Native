@@ -1,11 +1,11 @@
-# Matched original uncapped benchmark — 2026-11-25
+# Matched original uncapped benchmark â€” 2026-11-25
 
 This repeats the original early level-1 idle workload using the preserved old
-native executable, current native reconstruction and John's supplied executable.
+native executable, current native reconstruction and jedeyesniv-art's supplied executable.
 The old native binary hash matches the historical receipt. All are run afresh
 in alternating order, five trials at each virtual cadence, unrestricted affinity.
 
-| Virtual cadence | Preserved native FPS | Latest native FPS | John FPS |
+| Virtual cadence | Preserved native FPS | Latest native FPS | jedeyesniv-art FPS |
 | --- | ---: | ---: | ---: |
 | 24 Hz | 426.0 | 419.2 | 172.3 |
 | 60 Hz | 440.6 | 444.2 | 212.4 |
@@ -13,7 +13,7 @@ in alternating order, five trials at each virtual cadence, unrestricted affinity
 These are median trial throughputs, not frame caps. Latest versus preserved
 native is -1.6% at 24 Hz and +0.8% at 60 Hz. Individual trial ranges overlap
 substantially; this is broadly unchanged idle throughput, not a demonstrated
-optimization gain or a drop to 230 FPS. John's runs were especially variable
+optimization gain or a drop to 230 FPS. jedeyesniv-art's runs were especially variable
 without pinned CPU affinity; full ranges and timings are retained in the receipt.
 
 The original historical native medians were 432.9 and 440.7 FPS; rerunning the
@@ -23,7 +23,7 @@ rather than attributing machine/run variation to code.
 Method retained: 1440x1080 offscreen GPU target, no wall-clock pacing, no
 presentation, interpolation off, 32 active-picture warmup then 128 measured
 pictures. Native mixer/media uses the same virtual 24/60 Hz clock, without an
-audio-device queue. John uses the same original state entry and GPU drawing
+audio-device queue. jedeyesniv-art uses the same original state entry and GPU drawing
 gate. The old/native gameplay counters match at measured boundaries: at 24 Hz,
 wave=10, used=0 at active picture33; wave=10, used=2 at picture160; score/exit=0.
 

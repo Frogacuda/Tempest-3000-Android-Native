@@ -116,7 +116,7 @@ T3K_MOTION_COUNT; each raw RGBA file has a frame-metadata CSV beside it. These
 GPU readbacks deliberately stall execution and must not be used for performance
 measurements. `tools/t3k_motion_blur_compare.py` encodes the captured datasets
 and writes motion diagnostics. Raw evidence is under
-`research/tempest-profile/runs/motion-blur-*`. John's frozen handoff is unchanged.
+`research/tempest-profile/runs/motion-blur-*`. jedeyesniv-art's frozen handoff is unchanged.
 
 ## Separating displacement from accumulation
 

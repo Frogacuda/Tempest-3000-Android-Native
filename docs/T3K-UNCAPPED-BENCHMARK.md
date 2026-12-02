@@ -1,4 +1,4 @@
-# Uncapped native benchmark — 2026-11-25
+# Uncapped native benchmark â€” 2026-11-25
 
 For the subsequently repeated original idle comparison, see
 `T3K-MATCHED-IDLE-BENCHMARK.md`.
@@ -17,9 +17,9 @@ first 100 from statistics. Reported FPS is median trial throughput.
 | 120-cpu-ring | 9 | 230.2 | 5.065 |
 | 120-gpu-ring | 9 | 230.5 | 5.000 |
 
-The optimized 120 Hz build sustains about 230–231 fine updates/draws per second
+The optimized 120 Hz build sustains about 230â€“231 fine updates/draws per second
 in these windows, about 1.92x the 120 Hz target. All individual optimized trial
-rates were 226.5–248.0 for level 1 and 230.0–237.8 for level 9. This is not a
+rates were 226.5â€“248.0 for level 1 and 230.0â€“237.8 for level 9. This is not a
 guarantee for all scenes, graphics settings, or tail latency.
 
 The 24-reference path updates original game time once per picture; the fine
@@ -33,10 +33,10 @@ offloading; the level-1 difference overlaps observed run variation. Large-ring
 synthetic results remain evidence for that specific effect, not every scene.
 The copy-free feedback path is enabled in both A/B variants.
 
-This differs from the historical 432.9 FPS native / 188.5 FPS John benchmark,
+This differs from the historical 432.9 FPS native / 188.5 FPS jedeyesniv-art benchmark,
 which used a short early idle window and offscreen submission rather than this
 longer scripted combat route and real presentation. Do not calculate a regression
-or speedup between those figures. John was not rerun in this matrix.
+or speedup between those figures. jedeyesniv-art was not rerun in this matrix.
 
 The native mixer/media path runs with a deterministic virtual clock, without
 queueing to the playback device. Timing spans consecutive presentation completions,

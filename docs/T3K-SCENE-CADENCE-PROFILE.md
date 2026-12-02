@@ -4,7 +4,7 @@ For the corrected reference-speed investigation, see
 [T3K-REFERENCE-SCENE-PACING.md](T3K-REFERENCE-SCENE-PACING.md).
 The measurements below are native performance capacity, not reference pacing.
 
-These measurements profile our **native runtime and John's renderer**, not
+These measurements profile our **native runtime and jedeyesniv-art's renderer**, not
 Nuance and not NUON hardware. They answer whether higher native update rates
 fit on the test PC and where work is spent. They do not establish original
 scene playback speed, slowdown or intended pacing. Nuance/reference behavior
@@ -12,7 +12,7 @@ and hardware footage remain separate evidence for choosing reference speeds.
 
 ## Method
 
-15 serial runs at 1440×1080: level 1 and level 9 routes, each with the original
+15 serial runs at 1440Ã—1080: level 1 and level 9 routes, each with the original
 scene scheduler and the opt-in scene trial. Each combination has two ordinary
 runs and one GPU-completion-wait run. Three additional runs hold the opening
 selection/particle scene for 600 authored input-delay frames (two ordinary, one

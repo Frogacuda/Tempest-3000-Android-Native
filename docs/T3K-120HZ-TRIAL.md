@@ -7,7 +7,7 @@ Ready for initial hands-on testing, with presentation interpolation disabled.
 Geometry precision now applies across scenes. For the separate higher-rate
 opening/menu/transition trial and its coverage, see
 [T3K-SCENE-PRECISION.md](T3K-SCENE-PRECISION.md).
-This is exploratory work on the native collection integration. John's frozen
+This is exploratory work on the native collection integration. jedeyesniv-art's frozen
 handoff patch/ZIP has not been replaced or changed.
 
 From the Recomp workspace, double-click:

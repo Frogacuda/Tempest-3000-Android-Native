@@ -14,7 +14,7 @@ Glowing-number text remains CPU generated. This checkpoint does not offload
 all image effects. Ring shader creation is optional: decoding falls back to
 the CPU path if unavailable. Set `T3K_CPU_EFFECTS=1` before starting the game
 to compare the old CPU ring path. The 24 Hz reference and validation hosts
-retain CPU decoding; John's frozen handoff is unchanged. The existing 120 Hz
+retain CPU decoding; jedeyesniv-art's frozen handoff is unchanged. The existing 120 Hz
 launchers use the new path, including their original-cadence scenes.
 
 Fine-step feedback now pins immutable history by swapping texture ownership.

@@ -2,7 +2,7 @@
 
 [Project repository](https://github.com/Frogacuda/Tempest-3000-Android-Native)
 
-A standalone native Android port of the Tempest 3000 reconstruction from a PC port created together with jedeyesniv for his [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection). 
+A standalone native Android port of the Tempest 3000 reconstruction from a PC port created together with jedeyesniv-art for his [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection). 
 
 It allows for both faithful reproduction of the original game and enhanced frame rates, resolution, and sharpness. 
 

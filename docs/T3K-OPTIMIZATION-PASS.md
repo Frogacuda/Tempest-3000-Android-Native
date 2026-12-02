@@ -2,7 +2,7 @@
 
 All four targets from `T3K-STAGE-PROFILE.md` are implemented. The existing 120 Hz
 launchers use this build. CRT was explicitly off in all measurements and checks;
-its code was not changed. John's frozen handoff patch/ZIP remain unchanged.
+its code was not changed. jedeyesniv-art's frozen handoff patch/ZIP remain unchanged.
 
 ## Changes
 

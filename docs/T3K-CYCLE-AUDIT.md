@@ -207,7 +207,7 @@ For example, a stationary linear recurrence `y_next=A*y+B` has fractional
 operator `A_dt=A**dt`, `B_dt=B*(1-A_dt)/(1-A)` (or `B*dt` when A=1). A changing
 source or nonlinear layer cannot automatically use that simplification.
 
-The research build remains interpolation-free, and the handoff to John remains
+The research build remains interpolation-free, and the handoff to jedeyesniv-art remains
 unchanged. The next implementation work must use the intent ledger to adapt
 movement and its consumers together; the remaining audit is substantial.
 

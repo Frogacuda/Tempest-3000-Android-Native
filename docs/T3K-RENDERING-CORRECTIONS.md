@@ -22,7 +22,7 @@ mean RGB difference falls from 11.173 to 0.992 byte levels after the full pass.
 
 ## Vector strokes
 
-The original module's arithmetic is now distinguished from John's fitted
+The original module's arithmetic is now distinguished from jedeyesniv-art's fitted
 line appearance. Source colour Z is a signed 8.24 lane. Original endpoint
 strength before coverage is:
 

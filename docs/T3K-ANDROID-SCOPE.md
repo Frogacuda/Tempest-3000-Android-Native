@@ -1,6 +1,6 @@
 # Android port scope — agreed direction, 2026-11-26
 
-Stable Windows revision 3 and John's handoff remain the baseline. Android is a
+Stable Windows revision 3 and jedeyesniv-art's handoff remain the baseline. Android is a
 thin platform host over the same native game and renderer, with platform-specific
 UX. No Android executable has been built or validated at this checkpoint.
 

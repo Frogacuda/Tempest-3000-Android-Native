@@ -1,6 +1,6 @@
 # Upstream fixes integrated 2026-12-01
 
-Preview 22: John's save-state, progression and bonus-round fixes
+Preview 22: jedeyesniv-art's save-state, progression and bonus-round fixes
 
 Ported the requested upstream fixes into the shared native runtime and Android UX:
 - 082d295: archive the fractional simulation, host clock/counters, jump/contact/fire state and background timing, allowing saves with Enhanced scene timing enabled.

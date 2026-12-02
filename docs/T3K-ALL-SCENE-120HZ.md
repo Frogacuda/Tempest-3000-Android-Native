@@ -8,7 +8,7 @@ The 120 Hz research mode now runs fresh native simulation, input polling and
 geometry preparation throughout the game. It no longer falls back to original
 frame cadence for menus, death, transitions, bonus, entry, game over or editors.
 There is no presentation interpolation. This continues the existing collection
-integration; John's frozen baseline patch/ZIP is unchanged.
+integration; jedeyesniv-art's frozen baseline patch/ZIP is unchanged.
 
 ## Agreed reference pacing
 

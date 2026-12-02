@@ -1,6 +1,6 @@
-# Native Tempest 3000 — Android development preview
+# Native Tempest 3000 â€” Android development preview
 
-This is an Android host for the same reconstructed game used by John's collection.
+This is an Android host for the same reconstructed game used by jedeyesniv-art's collection.
 The Windows stable revision 3 and its handoff packages are unchanged. This is a
 first device-testing build, not a validated Android stable release.
 

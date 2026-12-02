@@ -45,8 +45,8 @@ Dependency license notices remain in their source directories. This snapshot doe
 
 ## Upstream acknowledgement
 
-This is a fork of John’s Tempest Collection (https://github.com/jedeyesniv-art/Tempest-Collection), substantially based on our contributions to its native implementation and improvements. See README.md and CREDITS.md for the shared project lineage.
+This is a fork of jedeyesniv-artâ€™s Tempest Collection (https://github.com/jedeyesniv-art/Tempest-Collection), substantially based on our contributions to its native implementation and improvements. See README.md and CREDITS.md for the shared project lineage.
 
 ## Version 1.0 packaged APK
 
-The distributed 1.0 APK uses the Gradle release variant (not debuggable), signed with the same existing local identity as the previews to preserve update compatibility. The source archive contains no keystore. The build script above produces a locally signed debug build for development; a distributor must retain their private signing identity for future updates. To build the unsigned release variant after the native build, repeat the Gradle packaging invocation with assembleRelease, then align and sign with the distributor’s retained key.
+The distributed 1.0 APK uses the Gradle release variant (not debuggable), signed with the same existing local identity as the previews to preserve update compatibility. The source archive contains no keystore. The build script above produces a locally signed debug build for development; a distributor must retain their private signing identity for future updates. To build the unsigned release variant after the native build, repeat the Gradle packaging invocation with assembleRelease, then align and sign with the distributorâ€™s retained key.

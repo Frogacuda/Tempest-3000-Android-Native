@@ -5,7 +5,7 @@ Current whole-game mode: [T3K-ALL-SCENE-120HZ.md](T3K-ALL-SCENE-120HZ.md). The n
 The 120 Hz research build now enables geometry precision regardless of whether
 its caller is gameplay, a menu, the opening, or a transition. Scene cadence is
 a separate opt-in trial (`--logic-hz=120 --scene-hz=120`). Interpolation is off.
-John's frozen integration patch remains unchanged.
+jedeyesniv-art's frozen integration patch remains unchanged.
 
 ## Geometry
 
@@ -50,7 +50,7 @@ Menu/opening reference speed comes from `menu_speed` (normally 30 Hz); generic
 transitions use `warp_speed` (normally 60 Hz). These preserve the chosen pacing,
 not a claim that hardware ran every scene at exactly those rates. Nonpositive
 settings fall back to gameplay speed; references are rounded and clamped to
-15–60 Hz. Policy is captured when a scene starts; changes apply next entry.
+15â€“60 Hz. Policy is captured when a scene starts; changes apply next entry.
 
 Subdivisions are floor(120/reference Hz), so normal 30/60 Hz scenes both reach
 120 Hz. A custom 21 Hz menu gets five subdivisions, or 105 Hz, preserving its

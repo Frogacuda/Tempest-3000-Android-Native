@@ -1,7 +1,7 @@
 # GPU numbers and scanline web mapping
 
 The existing 120 Hz launchers now enable both optimizations. Original 24 Hz
-reference rendering and John's frozen handoff remain unchanged. No interpolation
+reference rendering and jedeyesniv-art's frozen handoff remain unchanged. No interpolation
 is used. Native RAM, logic, texture animation timing and feedback cadence are
 unchanged by these rendering changes.
 

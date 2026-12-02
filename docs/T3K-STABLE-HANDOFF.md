@@ -1,6 +1,6 @@
-# Tempest Collection — stable native T3K handoff
+# Tempest Collection â€” stable native T3K handoff
 
-Checkpoint: **2026-11-26, revision 2 (aspect selection and corner HUD)**. This is a contribution to John's Tempest Collection,
+Checkpoint: **2026-11-26, revision 2 (aspect selection and corner HUD)**. This is a contribution to jedeyesniv-art's Tempest Collection,
 not a separate collection or competing project. The isolated binary package
 updates only its T3K component. No game image, BIOS, private save, extracted asset
 or captured reference fixture is included.
@@ -88,7 +88,7 @@ a conditional Restart to apply timing button appears for pending changes.
 
 Controller selection includes mouse/trackball. Mouse buttons: left fire, right
 jump, middle zapper. Gamepads use the native Nuon route (A fire, B zapper, RB
-R/jump by default), with remapping. Stick curve is 1–5 (default 2.5); gain applies
+R/jump by default), with remapping. Stick curve is 1â€“5 (default 2.5); gain applies
 to the selected stick/mouse path. Existing scores and ordinary picture/audio/
 controller preferences remain in their collection locations. Saved On=1/Off=0
 framerate settings migrate to 120Hz/Original; 60 selects the middle mode.
@@ -119,12 +119,12 @@ Current build/application checks and runtime results are in validation.json.
 - Reference speeds are agreed feel targets, not an exact simulation of original
   hardware slowdown. Variable enemy-density pacing is not implemented.
 - This checkpoint was tested on Windows x64/D3D12. Proton/Deck validation and a
-  full multi-game collection release assembly remain John's integration work.
-- No new blanket license is assigned. Preserve John/collection, SDL, stb_vorbis
+  full multi-game collection release assembly remain jedeyesniv-art's integration work.
+- No new blanket license is assigned. Preserve jedeyesniv-art/collection, SDL, stb_vorbis
   and the inherited disc-reader notices and licensing terms.
 
 The archive's `validation.json`, file hashes and source manifests identify the
 frozen checkpoint. The original native integration handoff remains unchanged. The first stable
 packages are retained under previous-revision-1; these same-name archives now
-contain revision 2, as requested before delivery to John. Future experiments
+contain revision 2, as requested before delivery to jedeyesniv-art. Future experiments
 should build on this snapshot without replacing these stable archives.
