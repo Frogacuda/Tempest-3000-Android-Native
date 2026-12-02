@@ -2,15 +2,16 @@
 
 [Project repository](https://github.com/Frogacuda/Tempest-3000-Android-Native)
 
-A standalone native Android port of the Tempest 3000 reconstruction from a PC port created together with jedeyesniv-art for his [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection). 
+A standalone native Android port of Tempest 3000 from a PC port created together with jedeyesniv-art for his [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection). 
 
 It allows for both faithful reproduction of the original game and enhanced frame rates, resolution, and sharpness. 
 
 It differs from its parent fork in a few ways:
+-Shaders are ported to Vulkan from original DirectX implementation.
 -Additional optimization for low-end mobile chipsets based on performance profiling. These changes are largely not useful in the PC parent. 
 -Touch controls have been added, with multiple options available. Controller support remains intact, and the game can hot-swap automatically based on most recent input. 
 -Support for 60Hz or 120Hz, detected based on availability, to ease the burden on lower-end chipsets
--Replaces the original wrapper for a vector-based Android-native that leverages the interface layer build for my OpenMinotaur project.
+-Replaces the original wrapper for a vector-based Android-native wrapper that leverages the interface layer build for my OpenMinotaur project.
 
 As a result, this has been successfully tested to run full speed on a MediaTek Helio G90T, the lowest end target I have to test on, so I believe it's fairly light. 
 
