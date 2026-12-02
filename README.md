@@ -7,7 +7,8 @@ A standalone native Android port of the Tempest 3000 reconstruction from a PC po
 It allows for both faithful reproduction of the original game and enhanced frame rates, resolution, and sharpness. 
 
 It differs from its parent fork in a few ways:
--Additional optimization for low-end mobile chipsets
+-Additional optimization for low-end mobile chipsets based on performance profiling. These changes are largely not useful in the PC parent. 
+-Touch controls have been added, with multiple options available. Controller support remains intact, and the game can hot-swap automatically based on most recent input. 
 -Support for 60Hz or 120Hz, detected based on availability, to ease the burden on lower-end chipsets
 -Replaces the original wrapper for a vector-based Android-native that leverages the interface layer build for my OpenMinotaur project.
 
@@ -32,9 +33,9 @@ Version 1.0 promotes the tested Preview 26 foundation without changing gameplay.
 
 ## Acknowledgements
 
-- **Jeff Minter / Llamasoft**” the original Tempest 3000 game.
+- **Jeff Minter / Llamasoft** the original Tempest 3000 game.
 - **jedeyesniv-art** [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection), the upstream project and the renderer/collection foundation used by this fork.
 - **Nuance / NuanceResurrection contributors** reference emulation and platform research used in reverse engineering, reconstruction, and validation.
-- **SDL, Xiph.org platform and audio dependencies.
+- **SDL, Xiph.org** platform and audio dependencies.
 
 See [credits and provenance](CREDITS.md), dependency notices under `third_party`, and the [preserved upstream README](docs/TEMPEST-COLLECTION-UPSTREAM-README.md). Existing notices and licenses are retained; this fork does not assign a new blanket license to upstream code or the original game.
