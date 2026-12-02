@@ -1,10 +1,17 @@
-# Tempest 3000 for Android â€” 1.0
+# Tempest 3000 for Android v.0
 
 [Project repository](https://github.com/Frogacuda/Tempest-3000-Android-Native)
 
-A standalone native Android port of Tempest 3000, forked from [Johnâ€™s Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection).
+A standalone native Android port of the Tempest 3000 reconstruction from a PC port created together with jedeyesniv for his [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection). 
 
-This fork is substantially based on the native reconstruction, high-framerate architecture, renderer improvements and other work we contributed to Tempest Collection. It builds on Johnâ€™s collection, renderer and integration work, and carries that shared foundation into a dedicated Android app. The upstream collection remains the home of the broader desktop project.
+It allows for both faithful reproduction of the original game and enhanced frame rates, resolution, and sharpness. 
+
+It differs from its parent fork in a few ways:
+-Additional optimization for low-end mobile chipsets
+-Support for 60Hz or 120Hz, detected based on availability, to ease the burden on lower-end chipsets
+-Replaces the original wrapper for a vector-based Android-native that leverages the interface layer build for my OpenMinotaur project.
+
+As a result, this has been successfully tested to run full speed on a MediaTek Helio G90T, the lowest end target I have to test on, so I believe it's fairly light. 
 
 ## Features
 
@@ -26,7 +33,7 @@ Version 1.0 promotes the tested Preview 26 foundation without changing gameplay.
 ## Acknowledgements
 
 - **Jeff Minter / Llamasoft** â€” the original Tempest 3000 game.
-- **John / jedeyesniv-art** â€” [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection), the upstream project and the renderer/collection foundation used by this fork.
+- **jedeyesniv-art** â€” [Tempest Collection](https://github.com/jedeyesniv-art/Tempest-Collection), the upstream project and the renderer/collection foundation used by this fork.
 - **Our contributions to Tempest Collection** â€” native game reconstruction, high-framerate simulation and effect adaptation, renderer fidelity and performance work, controls and integration improvements that form much of this forkâ€™s foundation.
 - **Nuance / NuanceResurrection contributors** â€” reference emulation and platform research used in reconstruction and validation.
 - **SDL, Xiph.org and OpenMinotaur contributors** â€” platform, audio and vector-interface dependencies.
