@@ -1,4 +1,4 @@
-# Tempest 3000 for Android v.0
+# Tempest 3000 for Android v1.0
 
 [Project repository](https://github.com/Frogacuda/Tempest-3000-Android-Native)
 
