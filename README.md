@@ -25,6 +25,12 @@ As a result, this has been successfully tested to run full speed on a MediaTek H
 
 The game's program, data and music are supplied by the user's disc image; they are not distributed with this project. This is an unofficial community project, not an official Llamasoft or Atari release.
 
+## Development
+
+This was a very interesting/complicated title to try to modernize, particularly in terms of framerate. Its gameplay logic is hardcoded to the frame step, which isn't altogether unusual for older games, but it's particularly thorny in this game for a few reasons. First, while most games coded this way actually run at a stable framerate most of the time, Tempest 3000 almost never hits its target framerate. This means that it is, in essence, designed to run in a perpetual state of slowdown, and a highly variable one, at that. This means that gameplay speed has to be estimated based on what's happening on-screen. Rather than attempt to perfectly reproduce gameplay speed based on the amount of rendering burden, I found it more productive to establish average performance for things like gameplay, transitions, menus, and effects based on performance profiling, allowing the game to have some consistency of feel that the original lacked. 
+
+Gameplay logic can be moved to smaller, more frequent increments to produce a higher framerate, but this creates a lot of problems because this game relies so heavily on framebuffer effects; in layman's terms, this means each frame uses the previous frame as part of its effects, and when those frames get closer together, it changes the look of the game. So these effects had to be refactored as well, accumulation weakened and expanded, and other effects either moved to smaller increments or incremented less frequently until the results more closely matched. There is no way to get a pixel-exact match with a higher framerate due to the nature of these effects, but we can at least match the amount of travel, speed, etc, and make them sync up pretty well. 
+
 ## Build and source package
 
 See [Android build instructions](docs/T3K-ANDROID-BETA-SOURCE.md). The packaged source includes SDL, Ogg, Vorbis and the OpenMinotaur widget dependencies. The SDK, NDK, Java toolchain and private signing keys are not included.
